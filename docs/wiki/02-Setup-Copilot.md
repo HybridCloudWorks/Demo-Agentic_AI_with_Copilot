@@ -85,7 +85,7 @@ Expected: names all 7 agents with codenames and the 12 skills.
 | Concern | Copilot behavior |
 |---|---|
 | Agent format | `.github/agents/<name>.agent.md`, YAML frontmatter with `tools`, `agents`, `handoffs`, optional `model` |
-| Model pinning | `software-engineer` pins `Claude Sonnet 4.6 (copilot)`; edit or remove if unavailable on your plan |
+| Model choice | No agent pins a model, so each one uses the model you selected. To pin one, add a `model:` line to the frontmatter |
 | Handoff buttons | May appear in VS Code; in Copilot CLI, the `task` tool is the only mechanism — agents are instructed to use it regardless |
 | Skills | `.github/skills/<name>/SKILL.md`; if your Copilot version predates Agent Skills, paste the SKILL.md content into the prompt or convert to `.github/instructions/*.instructions.md` |
 
@@ -96,6 +96,6 @@ Expected: names all 7 agents with codenames and the 12 skills.
 | Agents/skills missing entirely | Nesting is wrong — `.github/` must be at the project top level, not under `your-project/copilot/`. |
 | Agents missing from picker | Filenames must end `.agent.md`; frontmatter must parse (watch quoted strings); reload window. |
 | Handoff button does nothing | Invoke via chat instead: select the target agent and paste the handoff payload. |
-| Model error on software-engineer | Remove the `model:` line to use your default model. |
+| Model error on an agent | If you added a `model:` line, remove it to use your default model. |
 
 Next: [03 — Test Prompts L1](03-Test-Prompts-L1.md)

@@ -70,7 +70,7 @@ your-project/
 Open **Customizations** in the Claude panel (the same view as in the demo screenshots):
 
 - **Agents** → should list all 7 agents (Project scope, from `.claude/agents/`).
-- **Skills** → count should include the project skills: `adr-authoring`, `azure-cloud-migrate`, `azure-compliance`, `azure-cost`, `azure-deploy`, `azure-verified-modules`, `drawio-skill` (the official diagrams skill), `github-actions-security`, `handoff-contracts`, `report-issue`, `terraform-validation`.
+- **Skills** → count should include the project skills: `adr-authoring`, `azure-cloud-migrate`, `azure-compliance`, `azure-cost`, `azure-deploy`, `azure-resource-visualizer`, `azure-verified-modules`, `drawio-skill` (the official diagrams skill), `github-actions-security`, `handoff-contracts`, `report-issue`, `terraform-validation`.
 - **Instructions** → `CLAUDE.md` should show as the project instruction file.
 
 Quick smoke test — ask Claude:
